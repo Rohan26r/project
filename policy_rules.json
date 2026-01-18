@@ -1,0 +1,55 @@
+{
+  "policies": [
+    {
+      "policy_id": "POL_001",
+      "payer_name": "HealthCorp",
+      "procedure_name": "MRI of Knee, Joint",
+      "cpt_code": "73721",
+      "medical_necessity_criteria": [
+        {
+          "id": "crit_1",
+          "description": "Patient reports knee pain for at least 6 weeks.",
+          "mandatory": true
+        },
+        {
+          "id": "crit_2",
+          "description": "Physical examination shows limited range of motion or swelling.",
+          "mandatory": true
+        },
+        {
+          "id": "crit_3",
+          "description": "Patient has tried conservative treatment (Rest, Ice, NSAIDs) for at least 4 weeks.",
+          "mandatory": true
+        },
+        {
+          "id": "crit_4",
+          "description": "Patient has completed at least 6 weeks of Physical Therapy with no improvement.",
+          "mandatory": true
+        },
+        {
+          "id": "crit_5",
+          "description": "X-ray results are inconclusive or suggest need for soft tissue visualization.",
+          "mandatory": true
+        }
+      ]
+    },
+    {
+      "policy_id": "POL_002",
+      "payer_name": "HealthCorp",
+      "procedure_name": "MRI of Cervical Spine",
+      "cpt_code": "72141",
+      "medical_necessity_criteria": [
+        {
+          "id": "crit_1",
+          "description": "Neck pain radiating to the arm (radiculopathy).",
+          "mandatory": true
+        },
+        {
+          "id": "crit_2",
+          "description": "Failure of 6 weeks of conservative therapy.",
+          "mandatory": true
+        }
+      ]
+    }
+  ]
+}

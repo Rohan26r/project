@@ -1,0 +1,11 @@
+Patient Name: Jane Doe
+Policy ID: UNI_001
+Member Since: 2024-06-01
+Current Date: 2026-01-17
+Procedure Requested: Inguinal Hernia Repair (Surgery)
+
+Clinical History:
+Patient complaints of abdominal pain and swelling.
+Ultrasound confirms Inguinal Hernia.
+Physician recommends surgical intervention (Laparoscopic Hernioplasty).
+Patient is generally healthy.

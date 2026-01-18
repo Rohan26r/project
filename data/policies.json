@@ -1,0 +1,129 @@
+[
+    {
+        "policy_name": "Hackathon Health Corp",
+        "policy_id": "HACK_001",
+        "waiting_periods": {
+            "initial_illness": {
+                "days": 90,
+                "description": "Strict 90 day initial wait"
+            },
+            "specific_diseases": {
+                "5_years": [
+                    "Any Surgery",
+                    "Knee Replacement",
+                    "Hernia"
+                ]
+            },
+            "pre_existing_diseases": {
+                "months": 60,
+                "description": "Covered after 60 months"
+            }
+        },
+        "exclusions": [
+            "Weekend Admissions",
+            "Treatments starting with letter Z"
+        ]
+    },
+    {
+        "policy_name": "SBI General Health Insurance",
+        "policy_id": "SBI_001",
+        "waiting_periods": {
+            "initial_illness": {
+                "days": 30,
+                "description": "No cover for illness in first 30 days"
+            },
+            "specific_diseases": {
+                "1_year": [
+                    "Hernia",
+                    "Hydrocele",
+                    "Piles",
+                    "Fistula",
+                    "Tonsillectomy",
+                    "Gastric Ulcer"
+                ],
+                "2_years": [
+                    "Cataract",
+                    "Hysterectomy",
+                    "Joint Replacement",
+                    "Prostatic Hypertrophy",
+                    "Spondylitis"
+                ]
+            },
+            "pre_existing_diseases": {
+                "months": 48,
+                "description": "Covered after 48 months of continuous coverage"
+            }
+        },
+        "exclusions": [
+            "Obesity treatment (unless BMI > 40 + comorbidities)",
+            "Cosmetic Surgery",
+            "Refractive Error correction (< 7.5 diopters)",
+            "Self-inflicted injuries",
+            "Alcohol/Drug abuse treatment"
+        ]
+    },
+    {
+        "policy_name": "Max Bupa Health Companion",
+        "policy_id": "MAX_001",
+        "waiting_periods": {
+            "initial_illness": {
+                "days": 30,
+                "description": "No cover for illness in first 30 days"
+            },
+            "specific_diseases": {
+                "24_months": [
+                    "Stones",
+                    "Tumors",
+                    "Cataract",
+                    "Hernia",
+                    "Hysterectomy",
+                    "Joint Replacement",
+                    "Spondylitis"
+                ]
+            },
+            "pre_existing_diseases": {
+                "months": 48,
+                "description": "Covered after 48 months of continuous coverage"
+            }
+        },
+        "exclusions": [
+            "Cosmetic Surgery",
+            "Experimental treatment",
+            "Obesity treatment",
+            "Self-inflicted injuries"
+        ]
+    },
+    {
+        "policy_name": "Universal Sompo A-Plus",
+        "policy_id": "UNI_001",
+        "waiting_periods": {
+            "initial_illness": {
+                "days": 30,
+                "description": "No cover for illness in first 30 days"
+            },
+            "specific_diseases": {
+                "24_months": [
+                    "Benign Tumours",
+                    "Cataract",
+                    "Hernia",
+                    "Hydrocele",
+                    "Piles",
+                    "Fistula",
+                    "Spondylitis"
+                ],
+                "36_months": [
+                    "Joint Replacement"
+                ]
+            },
+            "pre_existing_diseases": {
+                "months": 36,
+                "description": "Covered after 36 months of continuous coverage"
+            }
+        },
+        "exclusions": [
+            "Cosmetic Surgery",
+            "Refractive Error (< 7.5 diopters)",
+            "Maternity (unless add-on purchased)"
+        ]
+    }
+]

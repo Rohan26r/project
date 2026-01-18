@@ -1,0 +1,11 @@
+Patient Name: John Doe
+Policy ID: SBI_001
+Member Since: 2024-06-01
+Current Date: 2026-01-17
+Procedure Requested: Inguinal Hernia Repair (Surgery)
+
+Clinical History:
+Patient presented with a bulge in the right groin area, associated with pain during lifting.
+Diagnosed with Right Inguinal Hernia 3 months ago.
+Conservative management failed. Surgery is recommended.
+Pre-op labs are normal. No major comorbidities.

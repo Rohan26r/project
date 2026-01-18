@@ -1,0 +1,11 @@
+Patient Name: Mike Smith
+Policy ID: MAX_001
+Member Since: 2020-01-01
+Current Date: 2026-01-17
+Procedure Requested: Rhinoplasty (Nose Job)
+
+Clinical History:
+Patient is unhappy with the shape of his nose.
+Requests cosmetic correction.
+No history of trauma or breathing difficulties.
+Strictly for aesthetic improvement.
